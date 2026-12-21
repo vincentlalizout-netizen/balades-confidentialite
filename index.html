@@ -31,12 +31,13 @@
 <main>
 
 <h1>Politique de confidentialité</h1>
-<p class="date">Application Android « Balades Littéraires » — dernière mise à jour : 19 décembre 2026</p>
+<p class="date">Application Android « Balades Littéraires » — dernière mise à jour : 20 décembre 2026</p>
 
 <div class="resume">
-  <strong>En bref.</strong> L'application ne demande ni compte, ni nom, ni adresse e-mail. Ta position sert uniquement,
-  sur ton téléphone, à repérer ton arrivée à une étape : elle n'est ni envoyée ni enregistrée sur nos serveurs.
-  L'application affiche un bandeau publicitaire fourni par Google (AdMob), qui traite certaines données selon tes choix de consentement.
+  <strong>En bref.</strong> L'application ne demande ni compte, ni nom, ni adresse e-mail. Ta position sert à repérer ton arrivée à une étape
+  et, seulement si tu le demandes, à calculer un itinéraire au départ de ta position : elle n'est jamais enregistrée sur nos serveurs.
+  Les cartes et les itinéraires sont fournis par Google (Google Maps), et l'application affiche un bandeau publicitaire fourni par Google (AdMob),
+  qui traite certaines données selon tes choix de consentement.
 </div>
 
 <h2>1. Qui est responsable de l'application ?</h2>
@@ -47,8 +48,9 @@
 
 <h3>Ta position (localisation)</h3>
 <p>Si tu l'autorises, l'application utilise la position de ton téléphone pendant que l'écran de la carte est ouvert, afin d'afficher ta position sur la carte et de détecter que tu es arrivé·e près d'une étape du parcours.
-Cette position est <strong>utilisée uniquement sur ton téléphone</strong> : elle n'est pas transmise à l'éditeur, ni enregistrée sur nos serveurs.
-L'autorisation est facultative et peut être retirée à tout moment dans les réglages d'Android ; sans elle, tu peux continuer à consulter les parcours et à marquer toi-même une étape comme visitée.</p>
+Cette détection d'arrivée est faite <strong>sur ton téléphone</strong> : l'éditeur ne reçoit pas ta position et ne l'enregistre pas sur ses serveurs.</p>
+<p>Ta position peut toutefois être traitée par <strong>Google</strong> dans deux cas : lorsque la carte Google Maps affiche ta position, et lorsque tu choisis « Ma position » comme point de départ d'un itinéraire (la position est alors envoyée à Google, uniquement pour calculer ce trajet).</p>
+<p>L'autorisation est facultative et peut être retirée à tout moment dans les réglages d'Android ; sans elle, tu peux continuer à consulter les parcours, afficher la carte, calculer un itinéraire entre deux étapes et marquer toi-même une étape comme visitée.</p>
 
 <h3>Données enregistrées sur ton téléphone</h3>
 <p>L'application mémorise localement : tes <strong>réglages</strong> (thème, couleurs, police, taille du texte, lecture automatique), ta <strong>progression</strong> (les étapes que tu as visitées) et une <strong>copie de la liste des parcours</strong> pour l'utiliser sans connexion.
@@ -59,10 +61,11 @@ Ces données restent sur ton appareil et disparaissent quand tu désinstalles l'
 Comme pour toute connexion à internet, ton adresse IP et des informations techniques (type d'appareil, date et heure de la requête) peuvent être enregistrées par l'hébergeur dans ses journaux de fonctionnement.
 L'éditeur ne relie pas ces informations à ton identité. Politique de confidentialité de Supabase : <a href="https://supabase.com/privacy">supabase.com/privacy</a>.</p>
 
-<h3>Cartes</h3>
-<p>Le fond de carte provient d'<strong>OpenStreetMap</strong>. Lorsque la carte s'affiche, ton téléphone télécharge des « tuiles » de carte auprès des serveurs d'OpenStreetMap, qui reçoivent ton adresse IP et la zone affichée.
-Politique de confidentialité de la Fondation OpenStreetMap : <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy">wiki.osmfoundation.org/wiki/Privacy_Policy</a>.</p>
-<p>Le bouton « Itinéraire » ouvre le lieu de la prochaine étape dans une application ou un site de cartographie externe (par exemple Google Maps), qui applique ses propres règles de confidentialité.</p>
+<h3>Cartes et itinéraires (Google Maps)</h3>
+<p>Les cartes et le calcul d'itinéraires à pied ou en voiture sont fournis par <strong>Google Maps Platform</strong>. Pour afficher la carte, Google reçoit notamment ton adresse IP, des informations sur ton appareil et la zone affichée.
+Quand tu demandes un itinéraire, les coordonnées du point de départ et du point d'arrivée sont envoyées à Google pour calculer le trajet.</p>
+<p>Le bouton « Ouvrir dans Google Maps » ouvre le trajet dans l'application ou le site Google Maps, qui applique ses propres règles de confidentialité.
+Politique de confidentialité de Google : <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 
 <h3>Lecture à voix haute</h3>
 <p>La lecture des textes utilise la <strong>synthèse vocale de ton téléphone</strong> (selon le moteur installé, elle fonctionne sur l'appareil ou via le service du fabricant). Les enregistrements audio d'acteurs sont simplement lus depuis nos serveurs.</p>
@@ -84,9 +87,10 @@ Tu peux aussi réinitialiser ou supprimer l'identifiant publicitaire dans les r�
 <table>
   <thead><tr><th>Donnée</th><th>Pourquoi</th><th>Où elle va</th></tr></thead>
   <tbody>
-    <tr><td>Position</td><td>Afficher ta position, détecter l'arrivée à une étape</td><td>Reste sur ton téléphone</td></tr>
+    <tr><td>Position</td><td>Afficher ta position, détecter l'arrivée à une étape, calculer un itinéraire à ta demande</td><td>Reste sur ton téléphone ; envoyée à Google seulement pour afficher ta position sur la carte ou calculer un itinéraire depuis « Ma position »</td></tr>
     <tr><td>Réglages, progression, copie des parcours</td><td>Personnaliser l'application, reprendre ta balade, fonctionner sans connexion</td><td>Reste sur ton téléphone</td></tr>
-    <tr><td>Adresse IP, données techniques</td><td>Charger les contenus et les cartes</td><td>Supabase, OpenStreetMap</td></tr>
+    <tr><td>Adresse IP, données techniques</td><td>Charger les contenus</td><td>Supabase</td></tr>
+    <tr><td>Adresse IP, zone affichée, points de départ et d'arrivée d'un itinéraire</td><td>Afficher la carte et calculer les itinéraires</td><td>Google (Google Maps)</td></tr>
     <tr><td>Identifiant publicitaire, IP, informations sur l'appareil</td><td>Afficher et mesurer la publicité</td><td>Google (AdMob)</td></tr>
   </tbody>
 </table>
@@ -99,15 +103,15 @@ Tu peux aussi réinitialiser ou supprimer l'identifiant publicitaire dans les r�
 </ul>
 
 <h2>5. Destinataires et transferts</h2>
-<p>Les données techniques mentionnées ci-dessus sont traitées par nos prestataires : Supabase (hébergement des contenus), la Fondation OpenStreetMap (cartes) et Google (publicité).
+<p>Les données techniques mentionnées ci-dessus sont traitées par nos prestataires : Supabase (hébergement des contenus) et Google (cartes, itinéraires et publicité).
 Certains de ces prestataires peuvent traiter des données en dehors de l'Union européenne, dans le cadre de garanties prévues par le RGPD (par exemple les clauses contractuelles types ou le cadre de protection des données UE–États-Unis). Nous ne vendons aucune donnée.</p>
 
 <h2>6. Durée de conservation</h2>
-<p>Les données stockées sur ton téléphone sont conservées jusqu'à la désinstallation de l'application ou l'effacement de ses données. Les durées de conservation des données traitées par Google, Supabase et OpenStreetMap sont définies dans leurs politiques respectives, citées plus haut.</p>
+<p>Les données stockées sur ton téléphone sont conservées jusqu'à la désinstallation de l'application ou l'effacement de ses données. Les durées de conservation des données traitées par Google et Supabase sont définies dans leurs politiques respectives, citées plus haut.</p>
 
 <h2>7. Tes droits</h2>
 <p>Conformément au Règlement général sur la protection des données (RGPD) et à la loi « Informatique et Libertés », tu disposes d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de tes données, ainsi que du droit de retirer ton consentement à tout moment.</p>
-<p>L'éditeur ne conservant pas de données permettant de t'identifier, ces droits s'exercent surtout auprès des prestataires cités (notamment Google pour la publicité, via ton compte Google et les réglages d'Android). Pour toute demande, écris à continette_mvz@yahoo.fr.</p>
+<p>L'éditeur ne conservant pas de données permettant de t'identifier, ces droits s'exercent surtout auprès des prestataires cités (notamment Google pour les cartes et la publicité, via ton compte Google et les réglages d'Android). Pour toute demande, écris à continette_mvz@yahoo.fr.</p>
 <p>Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la CNIL : <a href="https://www.cnil.fr">www.cnil.fr</a>.</p>
 
 <h2>8. Enfants</h2>
